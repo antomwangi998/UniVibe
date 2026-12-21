@@ -2,10 +2,10 @@ package com.univibe.app.features.legal
 
 /** Who runs UniVibe and how to reach them. One place, so a new domain or phone number is a one-line change. */
 object LegalContact {
-    const val OPERATOR = "SwiftNet"
+    const val OPERATOR = "ElyunoLabs"
     const val PERSON = "Antony Mwangi"
-    /** Temporary address on another project's domain; replace when UniVibe has its own. */
-    const val EMAIL = "info@univibe.swiftpesanet.co.ke"
+    /** Primary contact address for UniVibe legal and support enquiries. */
+    const val EMAIL = "info@elyunolabs.com"
     const val PHONE = "0729612106"
     const val COPYRIGHT = "© UniVibe 2026. All rights reserved."
 }
