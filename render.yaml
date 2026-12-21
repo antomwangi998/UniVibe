@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: univibe-public
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./website
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=()
+      - path: /*
+        name: Cache-Control
+        value: no-cache
